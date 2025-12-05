@@ -1,0 +1,7 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+numpy==1.26.4
+pyaudio==0.2.13
+# Optional: rnnoise Python bindings — not always available as binary on Windows
+# Try `pip install rnnoise` or install/compile RNNoise via WSL2 as described in README
+rnnoise==0.0.6
